@@ -53,7 +53,7 @@ add_entry("<b>CBRE SmartFM | Data Science Intern, Insights Explorer</b> | Jun–
 add_entry("<b>SMU Senior Design | Quorra, sponsored by Toyota Financial Services</b> | Aug–Dec 2025",
           "Built and demoed a team prototype for self-service analytics with React and FastAPI, including schema exploration, query history, result previews, and export workflows.",
           "Designed schema validation for generated SQL and required user approval before applying suggested changes.")
-add_entry("<b>CBRE SmartFM | Data Science Intern, HVAC Fault Detection</b> | Jun–Aug 2025",
+add_entry("<b>CBRE SmartFM | Software Engineering Intern, HVAC Fault Detection</b> | Jun–Aug 2025",
           "Prepared 5M+ HVAC time-series readings for fault-detection model development and evaluation against expert rules.",
           "Designed a semantic matching workflow to align natural-language HVAC fault rules with equipment metadata.")
 add_entry("<b>Southern Methodist University | Undergraduate Research, NLP</b> | Summer 2025",
